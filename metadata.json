@@ -1,0 +1,6 @@
+{
+  "name": "MandiWise",
+  "description": "Smart Vegetable Market Price & Profit Advisor helping farmers decide where and when to sell for maximum net profit using multilingual support, net profit analysis, and Gemini AI insights.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
